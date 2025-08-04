@@ -13,12 +13,3 @@ A clean, responsive landing page built using **HTML5** and **CSS3**. This projec
 - ✅ Footer with Font Awesome social icons
 - ✅ Hosted via GitHub Pages
 
----
-
-## 🚀 Live Demo
-
-[Click here to view the live site](https://shinjan26.github.io/responsive-landing-page/)  
-
----
-
-## 📁 Project Structure
